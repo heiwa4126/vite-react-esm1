@@ -1,32 +1,29 @@
 {
-	"name": "vite-react-esm1",
-	"version": "0.0.0",
-	"private": true,
-	"type": "module",
-	"scripts": {
-		"dev": "vite",
-		"build": "tsc -b && vite build",
-		"preview": "vite preview",
-		"bp": "tsc -b && vite build && vite preview",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
-	},
-	"dependencies": {
-		"react": "^19.3.1",
-		"react-dom": "^19.3.1"
-	},
-	"devDependencies": {
-		"@types/react": "^19.3.0",
-		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.1.2",
-		"globals": "^17.13.0",
-		"typescript": "~7.0.2",
-		"vite": "^8.3.5"
-	},
-	"pnpm": {
-		"onlyBuiltDependencies": [
-			"esbuild"
-		]
-	}
+  "name": "vite-react-esm1",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc -b && vp build",
+    "preview": "vp preview",
+    "bp": "tsc -b && vp build && vp preview",
+    "format": "vp fmt",
+    "lint": "vp lint",
+    "check": "vp fmt && vp lint --fix",
+    "prepare": "vp config"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "globals": "^17.14.0",
+    "typescript": "~7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  }
 }
