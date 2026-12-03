@@ -8,10 +8,11 @@
     "build": "tsc -b && vp build",
     "preview": "vp preview",
     "bp": "tsc -b && vp build && vp preview",
-    "format": "vp fmt",
-    "lint": "vp lint",
-    "check": "vp fmt && vp lint --fix",
-    "prepare": "vp config"
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "check": "oxfmt && oxlint --fix",
+    "prepare": "vp config",
+    "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
     "react": "^19.3.1",
