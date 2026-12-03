@@ -1,7 +1,7 @@
 onlyBuiltDependencies:
   - esbuild
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite-plus: 1.9.0
 overrides:
   vite@*: "catalog:"
